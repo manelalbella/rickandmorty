@@ -1,0 +1,17 @@
+nav {
+  padding: 5px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 50px;
+  background-color: lightblue;
+}
+
+nav h3,
+nav p {
+  margin: 0;
+}
+
+nav h3 {
+  cursor: pointer;
+}
